@@ -1,0 +1,24 @@
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# IDE / Editor
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Node (jeśli używasz)
+node_modules/
+
+# Python (jeśli używasz)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Inne
+*.log
+.env
+.env.local
